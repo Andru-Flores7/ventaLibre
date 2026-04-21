@@ -1,0 +1,189 @@
+/* src/assets/css/components/Header.css */
+
+.main-header {
+  width: 100%;
+  background-color: var(--header-bg);
+  color: var(--text-white);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Banner superior informativo */
+.top-banner {
+  background-color: var(--header-bg);
+  padding: 8px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-bottom: 1px solid var(--border-color, #1a1a1a);
+}
+
+.top-banner p {
+  margin: 0;
+}
+
+/* Contenido Principal (Contacto y Navegación) */
+.header-content {
+  padding: 12px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Barra de Contacto */
+.contact-bar {
+  font-style: normal;
+  width: 100%;
+}
+
+.contact-list {
+  list-style: none;
+  font-size: x-small;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.contact-list a {
+  color: var(--text-white);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  transition: color 0.2s;
+}
+
+.contact-list a:hover {
+  color: var(--accent-pink);
+}
+
+.contact-list i {
+  color: var(--accent-pink);
+  font-size: 1.1rem;
+}
+
+/* Navegación de Usuario */
+.user-nav {
+  width: 100%;
+}
+
+.user-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+}
+
+.user-nav a, 
+.user-nav button {
+  background: none;
+  border: none;
+  color: var(--text-white);
+  text-decoration: none;
+  font-size: 0.95rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  transition: opacity 0.2s;
+}
+
+.user-nav a:hover, 
+.user-nav button:hover {
+  opacity: 0.8;
+}
+
+.user-nav i {
+  color: var(--accent-pink);
+  font-size: 1.2rem;
+}
+
+
+
+
+
+
+@media (min-width: 1024px) {
+  /* src/assets/css/components/Header.css */
+
+.main-header {
+  
+}
+
+/* Banner superior informativo */
+.top-banner {
+ margin-bottom: 5px;
+}
+
+.top-banner p {}
+
+/* Contenido Principal (Contacto y Navegación) */
+.header-content {
+  flex-direction: row;
+}
+
+/* Barra de Contacto */
+.contact-bar {
+
+}
+
+.contact-list {
+
+}
+
+.contact-list a {
+ 
+}
+
+.contact-list a:hover {
+  
+}
+
+.contact-list i {
+  
+}
+
+/* Navegación de Usuario */
+.user-nav {
+
+}
+
+.user-nav ul {
+  
+}
+
+.user-nav a, 
+.user-nav button {
+ 
+}
+
+.user-nav a:hover, 
+.user-nav button:hover {
+ 
+}
+
+.user-nav i {
+ 
+}
+}
+
+
+
+
+
+
+
+
+

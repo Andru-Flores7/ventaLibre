@@ -1,0 +1,20 @@
+:root {
+  /* Fondo principal del Header y secciones oscuras */
+  --header-bg: #000000;
+ 
+  
+  /* Colores de Texto */
+  --text-white: #ffffff;
+
+  
+  /* Color  de los iconos */
+  --accent-pink: #d81b60;
+  
+  /* Fondo de la página */
+  --bg-body: #ffffff;
+  
+  /* Otros posibles colores */
+  
+  --bg-button: #EB360B;
+  --bg-cart:#0D1117;
+}

@@ -1,0 +1,62 @@
+/* src/assets/css/components/Footer.css */
+
+.main-footer {
+  width: 100%;
+  background-color: var(--header-bg); /* Usando el mismo fondo que el header */
+  color: var(--text-white);
+  padding: 20px 0;
+  margin-top: auto; /* Empuja el footer al final si hay flexbox */
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footer-info {
+  text-align: center;
+}
+
+.footer-info p {
+  margin: 5px 0;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.footer-social {
+  display: flex;
+  justify-content: center;
+}
+
+.social-list {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 25px;
+}
+
+.social-list a {
+  color: var(--text-white);
+  font-size: 1.5rem;
+  transition: transform 0.2s, color 0.2s;
+  display: block;
+}
+
+.social-list a:hover {
+  color: var(--accent-pink);
+  transform: translateY(-3px);
+}
+
+/* Responsivo */
+@media (min-width: 768px) {
+  .footer-content {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}

@@ -1,0 +1,118 @@
+/* secondary-navbar.css */
+.secondary-navbar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  padding: 20px 0;
+  background-color: var(--bg-body);
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.nav-link:hover {
+  color: var(--accent-pink);
+}
+
+.bi-gem {
+  color: var(--accent-pink);
+  font-size: 0.8rem;
+}
+
+.search-container {
+  width: 100%;
+  max-width: 400px;
+  padding: 0 20px;
+}
+
+.search-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-input {
+  width: 100%;
+  padding: 8px 15px 8px 40px;
+  border: 2px solid var(--accent-pink);
+  border-radius: 50px;
+  outline: none;
+  font-size: 0.9rem;
+  color: #666;
+  transition: box-shadow 0.3s ease;
+}
+
+.search-input::placeholder {
+  color: #999;
+}
+
+.search-input:focus {
+  box-shadow: 0 0 8px rgba(216, 27, 96, 0.2);
+}
+
+.search-icon {
+  position: absolute;
+  left: 15px;
+  color: var(--accent-pink);
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+/* Custom NavDropdown Styles */
+.nav-link-dropdown .dropdown-toggle {
+  text-decoration: none;
+  color: #333 !important;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  border: none;
+  background: transparent;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.nav-link-dropdown .dropdown-toggle:after {
+  color: var(--accent-pink);
+  margin-left: 8px;
+}
+
+.nav-link-dropdown .dropdown-toggle:hover {
+  color: var(--accent-pink) !important;
+}
+
+.nav-link-dropdown .dropdown-menu {
+  border: 1px solid var(--accent-pink);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(216, 27, 96, 0.1);
+  margin-top: 10px;
+}
+
+.nav-link-dropdown .dropdown-item {
+  font-size: 0.9rem;
+  color: #555;
+  padding: 8px 20px;
+  transition: all 0.2s ease;
+}
+
+.nav-link-dropdown .dropdown-item:hover {
+  background-color: var(--accent-pink);
+  color: white;
+}
